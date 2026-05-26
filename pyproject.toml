@@ -41,7 +41,7 @@ dependencies = [
     "cryptography==47.0.0",
     "eval-type-backport==0.3.1",
     "gitdb==4.0.12",
-    "gitpython==3.1.47",
+    "gitpython==3.1.50",
     "giturlparse==0.14.0",
     "google-auth==2.49.2",
     "googleapis-common-protos==1.74.0",
